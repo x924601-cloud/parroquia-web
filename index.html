@@ -155,7 +155,7 @@
     <!-- HERO SECTION EDITORIAL -->
     <section id="inicio" class="relative min-h-[90vh] flex items-center justify-center pt-24 overflow-hidden">
         <div class="absolute inset-0 z-0">
-            <img src="img/parroquia.jpeg" onerror="if(this.src.endsWith('.jpeg'))this.src='img/parroquia.jpg';" alt="Templo Parroquia Virgen de la Medalla Milagrosa" class="w-full h-full object-cover object-center">
+            <img src="https://images.unsplash.com/photo-1548625149-fc4a29cf7092?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" alt="Templo Parroquia Virgen de la Medalla Milagrosa" class="w-full h-full object-cover object-center">
             <div class="absolute inset-0 bg-gradient-to-r from-medalla-navy/95 via-medalla-navy/80 to-medalla-celesteDark/40"></div>
             <div class="absolute inset-0 bg-gradient-to-t from-medalla-navy/75 via-medalla-navy/20 to-transparent"></div>
         </div>
@@ -188,7 +188,7 @@
         </div>
     </section>
 
-    <!-- BIENVENIDA Y MENSAJE DEL PÁRROCO (CONECTADO A FIREBASE) -->
+    <!-- BIENVENIDA Y MENSAJE DEL PÁRROCO -->
     <section id="bienvenida" class="relative py-20 bg-[#FAFCFF]">
         <div class="absolute top-0 right-0 w-1/3 h-full bg-medalla-celesteLight rounded-l-full opacity-55 blur-3xl -z-10"></div>
 
@@ -197,7 +197,7 @@
                 <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
                     <!-- Columna Visual / Retrato Editorial -->
                     <div class="lg:col-span-5 min-h-[300px] lg:min-h-full relative">
-                        <img src="img/parroco.jpeg" onerror="if(this.src.endsWith('.jpeg'))this.src='img/parroco.jpg';" alt="Comunidad Parroquial" class="w-full h-full object-cover object-center">
+                        <img src="https://images.unsplash.com/photo-1519491050282-cf00c82424b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80" alt="Comunidad Parroquial" class="w-full h-full object-cover object-center">
                         <div class="absolute inset-0 bg-gradient-to-t from-medalla-navy/85 via-medalla-navy/25 to-transparent"></div>
                         <div class="absolute bottom-6 left-6 right-6 text-white">
                             <span class="inline-block px-3 py-1 rounded-full bg-medalla-dorado/90 text-xs font-bold uppercase tracking-wider mb-2">Historia Viva</span>
@@ -206,7 +206,7 @@
                         </div>
                     </div>
                     
-                    <!-- Columna Texto Editorial (Actualizable desde admin.html) -->
+                    <!-- Columna Texto Editorial -->
                     <div class="lg:col-span-7 p-8 sm:p-10 lg:p-14 relative flex flex-col justify-center">
                         <i class="fa-solid fa-quote-right absolute top-8 right-10 text-5xl sm:text-6xl text-medalla-celesteLight opacity-70"></i>
                         
@@ -217,10 +217,11 @@
                         
                         <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl text-medalla-navy font-bold mb-6">Comunión, participación y misión</h2>
                         
-                        <!-- Texto conectado a Firestore (fb-mensaje-parroco) -->
-                        <div id="fb-mensaje-parroco" class="text-gray-600 space-y-4 font-normal leading-relaxed text-sm sm:text-base whitespace-pre-line mb-8">
-                            Cargando mensaje de bienvenida...
-                        </div>
+                        <div id="fb-mensaje-parroco" class="text-gray-600 space-y-4 font-normal leading-relaxed text-sm sm:text-base whitespace-pre-line mb-8">Muchas gracias por su interés en nuestra Parroquia Virgen de la Medalla Milagrosa. Ya sea que esté de visita, que desee hacer de ella su comunidad, o que simplemente le interese saber más sobre nuestra parroquia, nos da mucho gusto tenerlo aquí.
+
+Nuestra parroquia se fundó en 1949. En la actualidad, junto con otras once capillas forma una amplia comunidad eclesial territorial en la que el párroco es el pastor principal y cada capilla funciona como un centro de culto religioso y evangelización dentro de esa misma jurisdicción.
+
+La parroquia se trata de una comunidad de comunión, participación, misión, una familia espiritual cuyos miembros se comunican, se apoyan y se aman mutuamente. Puede ser un lugar para el propio crecimiento espiritual y para poner la fe en acción, sirviendo a Cristo con el propio talento.</div>
                         
                         <div class="flex flex-wrap items-center justify-between gap-4 border-t border-medalla-celesteLight pt-6">
                             <div class="flex items-center gap-3">
@@ -252,7 +253,7 @@
             <!-- Tarjetas superpuestas hacia la siguiente sección -->
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 -mb-36">
                 
-                <!-- Tarjeta 1: Horarios Parroquiales (Solo Sede Parroquial, Hora Santa y Confesiones) -->
+                <!-- Tarjeta 1: Horarios Parroquiales -->
                 <div class="bg-white text-medalla-navy p-8 md:p-10 rounded-3xl shadow-premium border-b-4 border-medalla-dorado relative group transition hover:-translate-y-1">
                     <div class="absolute -top-6 left-8 w-14 h-14 bg-gradient-to-br from-medalla-dorado to-amber-500 rounded-2xl flex items-center justify-center shadow-gold text-white text-2xl">
                         <i class="fa-regular fa-clock"></i>
@@ -264,10 +265,8 @@
                             <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-medalla-celesteLight text-medalla-celesteDark">Sede Parroquial</span>
                         </div>
                         
-                        <!-- Contenedor dinámico conectado a Firestore -->
-                        <div id="fb-horarios-misa" class="whitespace-pre-line text-gray-700 text-sm sm:text-base leading-relaxed bg-medalla-celesteLight/40 p-5 rounded-2xl border border-medalla-celeste/30 mb-5">
-                            Cargando horarios parroquiales...
-                        </div>
+                        <div id="fb-horarios-misa" class="whitespace-pre-line text-gray-700 text-sm sm:text-base leading-relaxed bg-medalla-celesteLight/40 p-5 rounded-2xl border border-medalla-celeste/30 mb-5">Celebración dominical en la Parroquia:
+• 9:00 am: Parroquia Virgen de la Medalla Milagrosa</div>
 
                         <!-- Bloques llamativos de Hora Santa y Confesiones -->
                         <div class="space-y-3">
@@ -297,7 +296,7 @@
                     
                     <div class="mt-6 pt-5 border-t border-dashed border-gray-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm">
                         <span class="font-bold text-medalla-navy"><i class="fa-regular fa-building text-medalla-dorado mr-1.5"></i> Oficina Parroquial:</span>
-                        <span class="text-gray-600">Lun-Vie 2:00 - 6:00 pm · Sáb 9:00 am - 12:00 pm</span>
+                        <span class="text-gray-600">Mar-Vie 2:00 - 6:00 pm · Sáb 9:00 am - 12:00 pm (Lun cerrado)</span>
                     </div>
                 </div>
 
@@ -353,7 +352,7 @@
             </div>
 
             <div class="space-y-4">
-                <!-- 1. BAUTISMO (Ícono de agua intacto) -->
+                <!-- 1. BAUTISMO -->
                 <div class="bg-white border border-medalla-celeste/45 border-l-4 border-l-medalla-celesteDark rounded-2xl shadow-sm hover:shadow-premium transition duration-300 overflow-hidden">
                     <button class="accordion-btn w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none group">
                         <div class="flex items-center gap-4">
@@ -514,7 +513,7 @@
         </div>
     </section>
 
-    <!-- GRUPOS PASTORALES: CARRUSEL CON LAS 5 PASTORALES -->
+    <!-- GRUPOS PASTORALES: CARRUSEL CON LAS 12 PASTORALES -->
     <section id="pastorales" class="py-20 bg-white overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-8 border-b border-medalla-celesteLight pb-6 gap-4">
@@ -529,19 +528,22 @@
             </div>
 
             <!-- Botones del carrusel en la esquina superior derecha, arriba de las tarjetas -->
-            <div class="flex justify-end gap-2.5 mb-5">
-                <button id="pastoral-prev-btn" aria-label="Pastoral anterior" class="w-10 h-10 rounded-full border border-medalla-celeste/50 bg-white flex items-center justify-center hover:bg-medalla-celesteLight text-medalla-navy transition shadow-sm">
-                    <i class="fa-solid fa-chevron-left text-xs"></i>
-                </button>
-                <button id="pastoral-next-btn" aria-label="Siguiente pastoral" class="w-10 h-10 rounded-full border border-medalla-celeste/50 bg-white flex items-center justify-center hover:bg-medalla-celesteLight text-medalla-navy transition shadow-sm">
-                    <i class="fa-solid fa-chevron-right text-xs"></i>
-                </button>
+            <div class="flex justify-between items-center mb-5">
+                <span class="text-xs text-gray-400 font-medium"><i class="fa-solid fa-arrows-left-right text-medalla-dorado mr-1.5"></i> Desliza o usa las flechas para ver las 12 pastorales</span>
+                <div class="flex gap-2.5">
+                    <button id="pastoral-prev-btn" aria-label="Pastoral anterior" class="w-10 h-10 rounded-full border border-medalla-celeste/50 bg-white flex items-center justify-center hover:bg-medalla-celesteLight text-medalla-navy transition shadow-sm">
+                        <i class="fa-solid fa-chevron-left text-xs"></i>
+                    </button>
+                    <button id="pastoral-next-btn" aria-label="Siguiente pastoral" class="w-10 h-10 rounded-full border border-medalla-celeste/50 bg-white flex items-center justify-center hover:bg-medalla-celesteLight text-medalla-navy transition shadow-sm">
+                        <i class="fa-solid fa-chevron-right text-xs"></i>
+                    </button>
+                </div>
             </div>
 
             <div id="pastorales-carousel" class="flex overflow-x-auto hide-scrollbar gap-6 carousel-container pb-4">
                 <!-- 1. Pastoral Juvenil -->
                 <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[23.5%] carousel-item group relative h-72 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-500 hover-zoom-img flex-shrink-0">
-                    <img src="img/pastoral-juvenil.jpeg" onerror="if(this.src.endsWith('.jpeg'))this.src='img/pastoral-juvenil.jpg';" alt="Pastoral Juvenil" class="w-full h-full object-cover">
+                    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pastoral Juvenil" class="w-full h-full object-cover">
                     <div class="absolute inset-0 bg-gradient-to-t from-medalla-navy via-medalla-navy/45 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
                     <div class="absolute inset-0 p-6 flex flex-col justify-end">
                         <div class="w-9 h-9 rounded-full bg-medalla-dorado text-white flex items-center justify-center mb-3">
@@ -598,30 +600,136 @@
                         </p>
                     </div>
                 </div>
-                    <!-- 5. Monaguillos -->
-                    <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[23.5%] carousel-item group relative h-72 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-500 hover-zoom-img flex-shrink-0">
-                        <img src="img/monaguillos.jpeg" onerror="if(this.src.endsWith('.jpeg'))this.src='img/monaguillos.jpg';" alt="Monaguillos" class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-medalla-navy via-medalla-navy/45 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
-                        <div class="absolute inset-0 p-6 flex flex-col justify-end">
-                            <div class="w-9 h-9 rounded-full bg-medalla-dorado text-white flex items-center justify-center mb-3">
-                                <i class="fa-solid fa-cross text-sm"></i>
-                            </div>
-                            <h3 class="font-serif text-xl font-bold text-white mb-1">Monaguillos</h3>
-                            <p class="text-medalla-celesteLight text-xs sm:text-sm font-light leading-relaxed">
-                                Servicio reverente en el altar y formación litúrgica para niños y jóvenes servidores.
-                            </p>
+
+                <!-- 5. Monaguillos -->
+                <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[23.5%] carousel-item group relative h-72 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-500 hover-zoom-img flex-shrink-0">
+                    <img src="https://images.unsplash.com/photo-1515162305285-0293e4767cc2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Monaguillos" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-medalla-navy via-medalla-navy/45 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute inset-0 p-6 flex flex-col justify-end">
+                        <div class="w-9 h-9 rounded-full bg-medalla-dorado text-white flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-cross text-sm"></i>
                         </div>
+                        <h3 class="font-serif text-xl font-bold text-white mb-1">Monaguillos</h3>
+                        <p class="text-medalla-celesteLight text-xs sm:text-sm font-light leading-relaxed">
+                            Servicio reverente en el altar y formación litúrgica para niños y jóvenes servidores.
+                        </p>
                     </div>
+                </div>
+
+                <!-- 6. Infancia -->
+                <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[23.5%] carousel-item group relative h-72 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-500 hover-zoom-img flex-shrink-0">
+                    <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pastoral de Infancia" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-medalla-navy via-medalla-navy/45 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute inset-0 p-6 flex flex-col justify-end">
+                        <div class="w-9 h-9 rounded-full bg-medalla-dorado text-white flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-child-reaching text-sm"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white mb-1">Infancia</h3>
+                        <p class="text-medalla-celesteLight text-xs sm:text-sm font-light leading-relaxed">
+                            Formación misionera, alegría y primeros pasos en la amistad con Jesús para los más pequeños.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 7. Coro -->
+                <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[23.5%] carousel-item group relative h-72 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-500 hover-zoom-img flex-shrink-0">
+                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Coro Parroquial" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-medalla-navy via-medalla-navy/45 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute inset-0 p-6 flex flex-col justify-end">
+                        <div class="w-9 h-9 rounded-full bg-medalla-dorado text-white flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-music text-sm"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white mb-1">Coro</h3>
+                        <p class="text-medalla-celesteLight text-xs sm:text-sm font-light leading-relaxed">
+                            Animación musical y canto litúrgico que elevan la oración de la asamblea en cada Eucaristía.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 8. Liturgia -->
+                <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[23.5%] carousel-item group relative h-72 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-500 hover-zoom-img flex-shrink-0">
+                    <img src="https://images.unsplash.com/photo-1507692049790-de58290a4334?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pastoral Litúrgica" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-medalla-navy via-medalla-navy/45 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute inset-0 p-6 flex flex-col justify-end">
+                        <div class="w-9 h-9 rounded-full bg-medalla-dorado text-white flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-book-bible text-sm"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white mb-1">Liturgia</h3>
+                        <p class="text-medalla-celesteLight text-xs sm:text-sm font-light leading-relaxed">
+                            Preparación digna de las celebraciones, proclamación de la Palabra y cuidado del culto divino.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 9. Catequesis -->
+                <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[23.5%] carousel-item group relative h-72 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-500 hover-zoom-img flex-shrink-0">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pastoral de Catequesis" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-medalla-navy via-medalla-navy/45 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute inset-0 p-6 flex flex-col justify-end">
+                        <div class="w-9 h-9 rounded-full bg-medalla-dorado text-white flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-book-open-reader text-sm"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white mb-1">Catequesis</h3>
+                        <p class="text-medalla-celesteLight text-xs sm:text-sm font-light leading-relaxed">
+                            Educación en la fe y preparación sacramental para niños, jóvenes y adultos de nuestra comunidad.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 10. Pro Templo -->
+                <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[23.5%] carousel-item group relative h-72 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-500 hover-zoom-img flex-shrink-0">
+                    <img src="https://images.unsplash.com/photo-1438232992991-995b7058bbb3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Comité Pro Templo" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-medalla-navy via-medalla-navy/45 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute inset-0 p-6 flex flex-col justify-end">
+                        <div class="w-9 h-9 rounded-full bg-medalla-dorado text-white flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-church text-sm"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white mb-1">Pro Templo</h3>
+                        <p class="text-medalla-celesteLight text-xs sm:text-sm font-light leading-relaxed">
+                            Cuidado, mantenimiento y recaudación de fondos para embellecer la casa de Dios.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 11. Delegados de la Palabra -->
+                <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[23.5%] carousel-item group relative h-72 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-500 hover-zoom-img flex-shrink-0">
+                    <img src="https://images.unsplash.com/photo-1504052434569-70ad5836ab65?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Delegados de la Palabra" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-medalla-navy via-medalla-navy/45 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute inset-0 p-6 flex flex-col justify-end">
+                        <div class="w-9 h-9 rounded-full bg-medalla-dorado text-white flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-scroll text-sm"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white mb-1">Delegados de la Palabra</h3>
+                        <p class="text-medalla-celesteLight text-xs sm:text-sm font-light leading-relaxed">
+                            Laicos comprometidos que animan celebraciones de la Palabra y acompañan nuestras capillas.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 12. Misión -->
+                <div class="min-w-[85%] sm:min-w-[46%] lg:min-w-[23.5%] carousel-item group relative h-72 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-500 hover-zoom-img flex-shrink-0">
+                    <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pastoral Misionera" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-medalla-navy via-medalla-navy/45 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute inset-0 p-6 flex flex-col justify-end">
+                        <div class="w-9 h-9 rounded-full bg-medalla-dorado text-white flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-compass text-sm"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white mb-1">Misión</h3>
+                        <p class="text-medalla-celesteLight text-xs sm:text-sm font-light leading-relaxed">
+                            Visita a los hogares y anuncio alegre del Evangelio en cada sector de Alcalde Díaz.
+                        </p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- ANUNCIOS PARROQUIALES (FIREBASE) Y CARRUSEL DE ACTIVIDADES -->
+    <!-- ANUNCIOS PARROQUIALES Y CARRUSEL DE ACTIVIDADES -->
     <section id="eventos" class="py-24 bg-medalla-celesteLight/40 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
                 
-                <!-- Columna Izquierda: Anuncios Parroquiales Dinámicos (Conectado a Firestore) -->
+                <!-- Columna Izquierda: Anuncios Parroquiales Dinámicos -->
                 <div class="lg:col-span-5">
                     <div class="mb-6">
                         <span class="text-medalla-celesteDark text-xs font-bold uppercase tracking-widest">Tablero Informativo</span>
@@ -629,7 +737,6 @@
                         <div class="w-12 h-1 bg-medalla-dorado"></div>
                     </div>
 
-                    <!-- Tarjeta principal editable desde admin.html -->
                     <div class="bg-white rounded-3xl p-7 shadow-premium border-t-4 border-medalla-dorado">
                         <div class="flex items-center justify-between mb-4">
                             <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-medalla-celesteLight text-medalla-celesteDark text-xs font-bold">
@@ -637,12 +744,12 @@
                             </span>
                             <span class="text-xs text-gray-400">Alcalde Díaz</span>
                         </div>
-                        <h3 id="fb-anuncio-titulo" class="font-serif text-2xl font-bold text-medalla-navy mb-3">
-                            Cargando anuncios...
-                        </h3>
-                        <p id="fb-anuncio-desc" class="text-gray-600 text-sm sm:text-base leading-relaxed whitespace-pre-line">
-                            Cargando información actualizada de la parroquia...
-                        </p>
+                        <h3 id="fb-anuncio-titulo" class="font-serif text-2xl font-bold text-medalla-navy mb-3">Anuncios Parroquiales</h3>
+                        <p id="fb-anuncio-desc" class="text-gray-600 text-sm sm:text-base leading-relaxed whitespace-pre-line">Atención en despacho parroquial (Calle Central & Calle Colón, Alcalde Díaz):
+• Martes a Viernes: 2:00 pm - 6:00 pm
+• Sábado: 9:00 am - 12:00 pm (Lunes y Domingo: cerrado)
+
+Para inscripciones a sacramentos o consultas: Tel. 318 0749 | WhatsApp (mensaje): +507 6450 7111.</p>
                     </div>
                 </div>
 
@@ -663,85 +770,84 @@
                         </div>
                     </div>
 
-                    <!-- Track del Carrusel (5 Actividades Solicitadas) -->
+                    <!-- Track del Carrusel (5 Actividades) -->
                     <div id="carousel" class="flex overflow-x-auto hide-scrollbar gap-6 carousel-container pb-4">
-                            <!-- 1. Feria Parroquial -->
-                            <div class="min-w-[88%] sm:min-w-[48%] carousel-item group">
-                                <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 h-full">
-                                    <div class="relative h-56 overflow-hidden">
-                                        <img id="img-actividad-feria" src="img/feria-parroquial.jpeg" onerror="if(this.src.endsWith('.jpeg'))this.src='img/feria-parroquial.jpg';" alt="Feria Parroquial" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
-                                        <div class="absolute top-4 left-4 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-sm text-xs font-bold text-medalla-dorado">
-                                            Convivencia Fraterna
-                                        </div>
-                                    </div>
-                                    <div class="p-6">
-                                        <h4 class="font-serif text-xl font-bold text-medalla-navy mb-2">Feria Parroquial</h4>
-                                        <p class="text-gray-500 text-sm font-light leading-relaxed">Encuentro comunitario de alegría, gastronomía y apoyo para las obras de nuestra parroquia.</p>
+                        <!-- 1. Feria Parroquial -->
+                        <div class="min-w-[88%] sm:min-w-[48%] carousel-item group">
+                            <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 h-full">
+                                <div class="relative h-56 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Feria Parroquial" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                                    <div class="absolute top-4 left-4 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-sm text-xs font-bold text-medalla-dorado">
+                                        Convivencia Fraterna
                                     </div>
                                 </div>
-                            </div>
-
-                            <!-- 2. Celebraciones Solemnes -->
-                            <div class="min-w-[88%] sm:min-w-[48%] carousel-item group">
-                                <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 h-full">
-                                    <div class="relative h-56 overflow-hidden">
-                                        <img id="img-actividad-santos" src="img/celebraciones-santos.jpeg" onerror="if(this.src.endsWith('.jpeg'))this.src='img/celebraciones-santos.jpg';" alt="Celebraciones Solemnes" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
-                                        <div class="absolute top-4 left-4 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-sm text-xs font-bold text-medalla-dorado">
-                                            Liturgia y Devoción
-                                        </div>
-                                    </div>
-                                    <div class="p-6">
-                                        <h4 class="font-serif text-xl font-bold text-medalla-navy mb-2">Celebraciones Solemnes</h4>
-                                        <p class="text-gray-500 text-sm font-light leading-relaxed">Fiestas patronales y solemnidades que avivan la devoción mariana y el testimonio de los santos.</p>
-                                    </div>
+                                <div class="p-6">
+                                    <h4 class="font-serif text-xl font-bold text-medalla-navy mb-2">Feria Parroquial</h4>
+                                    <p class="text-gray-500 text-sm font-light leading-relaxed">Encuentro comunitario de alegría, gastronomía y apoyo para las obras de nuestra parroquia.</p>
                                 </div>
                             </div>
+                        </div>
 
-                            <!-- 3. Misiones en las Comunidades -->
-                            <div class="min-w-[88%] sm:min-w-[48%] carousel-item group">
-                                <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 h-full">
-                                    <div class="relative h-56 overflow-hidden">
-                                        <img id="img-actividad-misiones" src="img/misiones-comunidades.jpeg" onerror="if(this.src.endsWith('.jpeg'))this.src='img/misiones-comunidades.jpg';" alt="Misiones en las Comunidades" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
-                                        <div class="absolute top-4 left-4 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-sm text-xs font-bold text-medalla-dorado">
-                                            Evangelización
-                                        </div>
-                                    </div>
-                                    <div class="p-6">
-                                        <h4 class="font-serif text-xl font-bold text-medalla-navy mb-2">Misiones en las Comunidades</h4>
-                                        <p class="text-gray-500 text-sm font-light leading-relaxed">Salida misionera a los hogares y capillas de Alcalde Díaz llevando la Palabra y cercanía de Cristo.</p>
+                        <!-- 2. Celebraciones Solemnes -->
+                        <div class="min-w-[88%] sm:min-w-[48%] carousel-item group">
+                            <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 h-full">
+                                <div class="relative h-56 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Celebraciones Solemnes" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                                    <div class="absolute top-4 left-4 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-sm text-xs font-bold text-medalla-dorado">
+                                        Liturgia y Devoción
                                     </div>
                                 </div>
-                            </div>
-
-                            <!-- 4. Dramatización de Semana Santa -->
-                            <div class="min-w-[88%] sm:min-w-[48%] carousel-item group">
-                                <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 h-full">
-                                    <div class="relative h-56 overflow-hidden">
-                                        <img id="img-actividad-pasion" src="img/dramatizacion.jpeg" onerror="if(this.src.endsWith('.jpeg'))this.src='img/dramatizacion.jpg';" alt="Dramatización de Semana Santa" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
-                                        <div class="absolute top-4 left-4 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-sm text-xs font-bold text-medalla-dorado">
-                                            Semana Santa
-                                        </div>
-                                    </div>
-                                    <div class="p-6">
-                                        <h4 class="font-serif text-xl font-bold text-medalla-navy mb-2">Dramatización de Semana Santa</h4>
-                                        <p class="text-gray-500 text-sm font-light leading-relaxed">Representación de la Pasión del Señor que invita a meditar el misterio redentor en comunidad.</p>
-                                    </div>
+                                <div class="p-6">
+                                    <h4 class="font-serif text-xl font-bold text-medalla-navy mb-2">Celebraciones Solemnes</h4>
+                                    <p class="text-gray-500 text-sm font-light leading-relaxed">Fiestas patronales y solemnidades que avivan la devoción mariana y el testimonio de los santos.</p>
                                 </div>
                             </div>
+                        </div>
 
-                            <!-- 5. Encuentros Juveniles -->
-                            <div class="min-w-[88%] sm:min-w-[48%] carousel-item group">
-                                <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 h-full">
-                                    <div class="relative h-56 overflow-hidden">
-                                        <img id="img-actividad-jovenes" src="img/encuentros-juveniles.jpeg" onerror="if(this.src.endsWith('.jpeg'))this.src='img/encuentros-juveniles.jpg';" alt="Encuentros Juveniles" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
-                                        <div class="absolute top-4 left-4 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-sm text-xs font-bold text-medalla-dorado">
-                                            Juventud en Cristo
-                                        </div>
+                        <!-- 3. Misiones en las Comunidades -->
+                        <div class="min-w-[88%] sm:min-w-[48%] carousel-item group">
+                            <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 h-full">
+                                <div class="relative h-56 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Misiones en las Comunidades" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                                    <div class="absolute top-4 left-4 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-sm text-xs font-bold text-medalla-dorado">
+                                        Evangelización
                                     </div>
-                                    <div class="p-6">
-                                        <h4 class="font-serif text-xl font-bold text-medalla-navy mb-2">Encuentros Juveniles</h4>
-                                        <p class="text-gray-500 text-sm font-light leading-relaxed">Espacios de oración, formación y fraternidad para los jóvenes de la parroquia y sus capillas.</p>
+                                </div>
+                                <div class="p-6">
+                                    <h4 class="font-serif text-xl font-bold text-medalla-navy mb-2">Misiones en las Comunidades</h4>
+                                    <p class="text-gray-500 text-sm font-light leading-relaxed">Salida misionera a los hogares y capillas de Alcalde Díaz llevando la Palabra y cercanía de Cristo.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4. Dramatización de Semana Santa -->
+                        <div class="min-w-[88%] sm:min-w-[48%] carousel-item group">
+                            <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 h-full">
+                                <div class="relative h-56 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1507692049790-de58290a4334?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dramatización de Semana Santa" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                                    <div class="absolute top-4 left-4 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-sm text-xs font-bold text-medalla-dorado">
+                                        Semana Santa
                                     </div>
+                                </div>
+                                <div class="p-6">
+                                    <h4 class="font-serif text-xl font-bold text-medalla-navy mb-2">Dramatización de Semana Santa</h4>
+                                    <p class="text-gray-500 text-sm font-light leading-relaxed">Representación de la Pasión del Señor que invita a meditar el misterio redentor en comunidad.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 5. Encuentros Juveniles -->
+                        <div class="min-w-[88%] sm:min-w-[48%] carousel-item group">
+                            <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 h-full">
+                                <div class="relative h-56 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Encuentros Juveniles" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                                    <div class="absolute top-4 left-4 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-sm text-xs font-bold text-medalla-dorado">
+                                        Juventud en Cristo
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h4 class="font-serif text-xl font-bold text-medalla-navy mb-2">Encuentros Juveniles</h4>
+                                    <p class="text-gray-500 text-sm font-light leading-relaxed">Espacios de oración, formación y fraternidad para los jóvenes de la parroquia y sus capillas.</p>
                                 </div>
                             </div>
                         </div>
@@ -853,12 +959,16 @@
                     </ul>
                 </div>
 
-                <!-- Columna 3: Horario de Oficina -->
+                <!-- Columna 3: Horario de Oficina (Corregido) -->
                 <div>
                     <h4 class="font-serif font-bold text-medalla-navy text-xl mb-5">Horario de Oficina</h4>
                     <div class="bg-medalla-celesteLight/45 p-5 rounded-2xl border border-medalla-celeste/30 space-y-3 text-sm">
                         <div class="flex justify-between items-center border-b border-medalla-celeste/20 pb-2">
-                            <span class="font-semibold text-medalla-navy">Lunes a Viernes</span>
+                            <span class="font-semibold text-medalla-navy">Lunes</span>
+                            <span class="text-red-500 font-semibold">Cerrado</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-medalla-celeste/20 pb-2">
+                            <span class="font-semibold text-medalla-navy">Martes a Viernes</span>
                             <span class="text-gray-700">2:00 pm - 6:00 pm</span>
                         </div>
                         <div class="flex justify-between items-center border-b border-medalla-celeste/20 pb-2">
@@ -888,7 +998,7 @@
                 </p>
                 <div class="flex items-center gap-6">
                     <a href="#inicio" class="hover:text-medalla-navy transition">Inicio</a>
-                    <a href="admin.html" class="hover:text-medalla-dorado transition flex items-center gap-1.5">
+                    <a href="#contacto" class="hover:text-medalla-dorado transition flex items-center gap-1.5">
                         <i class="fa-solid fa-lock text-xs"></i> Administración
                     </a>
                 </div>
@@ -1002,54 +1112,6 @@
         pastoralPrevBtn.addEventListener('click', () => {
             pastoralesCarousel.scrollBy({ left: -getPastoralScrollAmount(), behavior: 'smooth' });
         });
-    </script>
-
-    <!-- CONEXIÓN EN VIVO A FIREBASE FIRESTORE -->
-    <script type="module">
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
-        import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
-
-        const firebaseConfig = {
-            apiKey: "AIzaSyAUtkTIbLyykgdxgq0Le1iqG0IvZMehKc0",
-            authDomain: "parroquia-medalla-milagrosa.firebaseapp.com",
-            projectId: "parroquia-medalla-milagrosa",
-            storageBucket: "parroquia-medalla-milagrosa.firebasestorage.app",
-            messagingSenderId: "566502079957",
-            appId: "1:566502079957:web:878ff30f6f83981e36515c",
-            measurementId: "G-NQ6BD1DMQP"
-        };
-
-        const app = initializeApp(firebaseConfig);
-        const db = getFirestore(app);
-
-        // Datos reales extraídos del PDF como respaldo automático
-        const fallbackData = {
-            mensajeParroco: "Muchas gracias por su interés en nuestra Parroquia Virgen de la Medalla Milagrosa. Ya sea que esté de visita, que desee hacer de ella su comunidad, o que simplemente le interese saber más sobre nuestra parroquia, nos da mucho gusto tenerlo aquí.\n\nNuestra parroquia se fundó en 1949. En la actualidad, junto con otras once capillas forma una amplia comunidad eclesial territorial en la que el párroco es el pastor principal y cada capilla funciona como un centro de culto religioso y evangelización dentro de esa misma jurisdicción.\n\nLa parroquia se trata de una comunidad de comunión, participación, misión, una familia espiritual cuyos miembros se comunican, se apoyan y se aman mutuamente. Puede ser un lugar para el propio crecimiento espiritual y para poner la fe en acción, sirviendo a Cristo con el propio talento.",
-            horariosMisa: "Celebración dominical en la Parroquia:\n• 9:00 am: Parroquia Virgen de la Medalla Milagrosa",
-            tituloAnuncio: "Anuncios Parroquiales",
-            descAnuncio: "Atención en despacho parroquial (Calle Central & Calle Colón, Alcalde Díaz):\n• Lunes a Viernes: 2:00 pm - 6:00 pm\n• Sábado: 9:00 am - 12:00 pm (Domingo: cerrado)\n\nPara inscripciones a sacramentos o consultas: Tel. 318 0749 | WhatsApp (mensaje): +507 6450 7111."
-        };
-
-        async function cargarInformacionPublica() {
-            try {
-                const docRef = doc(db, "contenidos", "principal");
-                const docSnap = await getDoc(docRef);
-                const data = docSnap.exists() ? docSnap.data() : {};
-
-                document.getElementById('fb-mensaje-parroco').innerText = data.mensajeParroco || fallbackData.mensajeParroco;
-                document.getElementById('fb-horarios-misa').innerText = data.horariosMisa || fallbackData.horariosMisa;
-                document.getElementById('fb-anuncio-titulo').innerText = data.tituloAnuncio || data.tituloEvento || fallbackData.tituloAnuncio;
-                document.getElementById('fb-anuncio-desc').innerText = data.descAnuncio || data.descEvento || fallbackData.descAnuncio;
-            } catch (error) {
-                console.warn("Usando contenido local por defecto (verifica las reglas de lectura en Firestore):", error.code || error.message);
-                document.getElementById('fb-mensaje-parroco').innerText = fallbackData.mensajeParroco;
-                document.getElementById('fb-horarios-misa').innerText = fallbackData.horariosMisa;
-                document.getElementById('fb-anuncio-titulo').innerText = fallbackData.tituloAnuncio;
-                document.getElementById('fb-anuncio-desc').innerText = fallbackData.descAnuncio;
-            }
-        }
-
-        cargarInformacionPublica();
     </script>
 </body>
 </html>
